@@ -1,0 +1,68 @@
+body, html {
+    margin: 0; padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f6edf9;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+.hidden { display: none !important; }
+
+/* CALCULATOR STYLE */
+#game-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eae0f3;
+}
+
+.calculator-body {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 40px;
+    box-shadow: 0 15px 0px #e4daf0, 0 25px 40px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+.lcd-screen-container {
+    background: #e4ebd9;
+    border: 4px solid #d3dbca;
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+#question-text { font-size: 0.8rem; color: #4c5344; font-family: monospace; }
+#game-input { width: 100%; font-size: 28px; text-align: right; background: transparent; border: none; font-family: monospace; font-weight: bold; }
+
+.bubble-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.key { aspect-ratio: 1; border: none; border-radius: 45%; font-weight: bold; cursor: pointer; transition: 0.1s; }
+.key:active { transform: translateY(3px); }
+
+/* Colors from image_6 */
+.num-light { background: #f2edf5; color: #7b6d85; box-shadow: 0 4px #d7cee0; }
+.num-mid { background: #decde9; color: #8c72a3; box-shadow: 0 4px #c2add1; }
+.num-dark { background: #caafe3; color: white; box-shadow: 0 4px #ad90cb; }
+.func-light { background: #eae4ee; color: #a496b0; }
+.func-mid { background: #b193cb; color: white; }
+.func-dark { background: #6a4993; color: white; }
+.ok-purple-btn { background: #53307e; color: white; box-shadow: 0 4px #3a1e5c; }
+
+/* LETTER BOX */
+.hero { height: 100vh; background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; text-align: center; }
+.hero-text h1 { color: #4b0082; font-size: 4rem; margin: 0; text-shadow: 2px 2px 4px white; }
+
+.letter-section { padding: 60px 20px; display: flex; justify-content: center; background-size: cover; background-position: center; }
+.letter-box { background: white; padding: 40px; max-width: 450px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); line-height: 1.8; }
+
+.cursive-title, .cursive-header, .cursive-title-large { font-family: 'Dancing Script', cursive; }
+
+.final-question { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background-size: cover; }
+.button-group { display: flex; gap: 20px; }
+
+#yesBtn { background: #ff4d94; color: white; padding: 15px 40px; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; }
+#noBtn { background: #555; color: white; padding: 15px 40px; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; }
+
+#success-message { text-align: center; background: rgba(255, 255, 255, 0.9); padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); animation: popIn 0.5s ease-out; }
+@keyframes popIn { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }

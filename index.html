@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Hannah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="game-wrapper">
+        <div class="calculator-body">
+            <div class="lcd-screen-container">
+                <div id="question-text">Loading Question...</div>
+                <input type="text" id="game-input" readonly placeholder="">
+            </div>
+            <div class="bubble-grid">
+                <button class="key func-light">MRC</button>
+                <button class="key func-light">M-</button>
+                <button class="key func-light">M+</button>
+                <button class="key func-mid">CE</button>
+                <button class="key func-dark" onclick="clearInput()">AC</button>
+
+                <button class="key num-light" onclick="appendNum('7')">7</button>
+                <button class="key num-light" onclick="appendNum('8')">8</button>
+                <button class="key num-light" onclick="appendNum('9')">9</button>
+                <button class="key func-mid">÷</button>
+                <button class="key func-dark">→</button>
+
+                <button class="key num-mid" onclick="appendNum('4')">4</button>
+                <button class="key num-mid" onclick="appendNum('5')">5</button>
+                <button class="key num-mid" onclick="appendNum('6')">6</button>
+                <button class="key func-mid">×</button>
+                <button class="key func-dark">GT</button>
+
+                <button class="key num-dark" onclick="appendNum('1')">1</button>
+                <button class="key num-dark" onclick="appendNum('2')">2</button>
+                <button class="key num-dark" onclick="appendNum('3')">3</button>
+                <button class="key func-mid">-</button>
+                <button class="key func-dark">%</button>
+
+                <button class="key num-dark" onclick="appendNum('0')">0</button>
+                <button class="key num-dark" onclick="appendNum('00')">00</button>
+                <button class="key num-dark">.</button>
+                <button class="key func-mid">+</button>
+                <button class="key ok-purple-btn" onclick="checkAnswer()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <header class="hero" style="background-image: url('image.png');">
+            <div class="hero-text">
+                <h1 class="cursive-title">TO: HANNAH</h1>
+                <p>Scroll down, bao... 👇</p>
+            </div>
+        </header>
+
+        <section class="letter-section" style="background-image: url('image.png1');">
+            <div class="letter-box">
+                <p class="cursive-header">Hi bao!</p>
+                <p>I hope you appreciate this letter, heh. I made this for you to tell you that I'm finally saying yes to us. Seriously, simula pa lang nung una tayong magkausap, I already felt something different. It was that feeling that made me say to myself, "Sana ikaw na nga yung sagot sa mga hiling ko kay Lord"—my lifetime partner and my constant person.</p>
+                
+                <p>The world gets so chaotic sometimes, pero nung dumating ka, everything just suddenly calmed down. You brought so much peace and happiness into my life without even trying. Having you beside me just makes everything feel a little lighter, and honestly, hindi ko na talaga kayang isipin yung buhay ko kung wala ka.</p>
+
+                <p>You made me realize that love doesn’t always have to be loud or complicated. Minsan, love is just having someone who stays, listens, understands, and makes you feel safe no matter what. And that’s exactly who you are to me.</p>
+
+                <p>Thank you for always being so patient with me, lalo na kapag nag-aaway tayo. I know I can be difficult and hard to handle sometimes, pero you always choose to stay calm and understand me instead of making things worse. Thank you for accepting the real me, for staying by my side when I needed someone the most, and for being my peace pag overwhelming na ang lahat. Honestly, hindi ko alam kung anong ginawa ko to deserve someone like you, but I will always be grateful for you.</p>
+
+                <p>May mga araw talaga na nag-ooverthink ako, when everything feels too heavy, and my mind gets so messy. That's why I hope that when I’m upset, you will still know how to be gentle with me and provide the assurance I need. Because your presence alone is enough to calm me down. Your voice, your reassurance, and your little “andito lang ako” moments—they heal parts of me you probably don’t even realize are hurting. You loved me in the gentlest way possible, and that’s something I will always hold onto.</p>
+
+                <p>I know we’re still young and we have a long way to go, but one thing I’m absolutely sure of is that I want to experience every single bit of it with you. Every achievement, every bad day, every random kwento, and every little moment—gusto ko ikaw ang kasama ko sa lahat ng landas na tatahakin ko.</p>
+
+                <p>I will take care of your heart, and I promise a life with you, bao. I promise to love you not only during the easy days, but also during the days when things feel messy and uncertain. I want to grow with you, heal with you, and build dreams with you. Kahit gaano kahirap ang buhay, kahit ilang beses tayong mapagod, I still want to hold your hand through all of it.</p>
+
+                <p>You became more than just someone I love—naging tahanan na kita. The kind of home that makes me feel safe, understood, and genuinely loved.</p>
+                <p class="cursive-header" style="text-align: right;">From: Florence</p>
+            </div>
+        </section>
+
+        <section class="final-question" style="background-image: url('image.png1');">
+            <div id="proposal-content">
+                <h2 class="cursive-title-large">Will you be my girlfriend?</h2>
+                <div class="button-group">
+                    <button id="yesBtn" onclick="confettiEffect()">YES</button>
+                    <button id="noBtn" onclick="showError()">NO</button>
+                </div>
+            </div>
+            <div id="success-message" class="hidden">
+                <h1 class="cursive-title-large">SHE SAID YES! </h1>
+                <p>PAANUE BA EYAN SAKIN KANA FOREVER MISS 👺</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
